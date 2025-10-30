@@ -1,0 +1,175 @@
+main {
+    width: 100vw;
+    height: 100vh;
+    background: #bbffaa;
+}
+
+.card {
+
+    position: relative;
+    top: 8em;
+    left: 1em;
+    width: 36em;
+    height: 21em;
+    /* background: #ff9000; */
+    background-image: url(backbg.png);
+    background-repeat: repeat;
+    background-size: 100px 100px;
+    border-radius: 25px;
+
+}
+
+black-head {
+    position: absolute;
+    top: 40px;
+    width: 36em;
+    height: 4em;
+    background: black;
+}
+
+white-head {
+    position: absolute;
+    top: 125px;
+    align-items: right;
+    right: 35px;
+    width: 7em;
+    height: 3em;
+    background: white;
+}
+
+.back-text1 {
+    font-family: Shabnam;
+    position: absolute;
+    top: 186px;
+    left: 5px;
+    right: 10px;
+    text-align: right;
+    list-style-type: disc;
+    padding-right: 0px;
+    list-style-position: inside;
+}
+
+.back-text2 {
+    font-family: Shabnam;
+    position: absolute;
+    top: 222px;
+    left: 5px;
+    right: 10px;
+    text-align: right;
+    list-style-type: disc;
+    padding-right: 0px;
+    list-style-position: inside;
+}
+
+.back-text3 {
+    font-family: Shabnam;
+    position: absolute;
+    top: 273px;
+    left: 5px;
+    right: 10px;
+    text-align: right;
+    list-style-type: disc;
+    padding-right: 0px;
+    list-style-position: inside;
+}
+
+
+.line {
+    position: absolute;
+    top: 297px;
+    width: 576px;
+    height: 3px;
+    /*      background: #2f4ded;*/
+
+}
+
+.kar {
+    position: absolute;
+    left: 125px;
+    width: 451px;
+    height: 3px;
+    background: #6878d6;
+
+
+}
+
+/* قله توخالی */
+.peak {
+    position: absolute;
+    left: 95px;
+    /* مکان قله روی خط */
+    bottom: 17px;
+    width: 40px;
+    transform: rotate(60deg);
+    background: #6878d6;
+    height: 3px;
+    border-radius: 30px;
+}
+
+.peak1 {
+    position: absolute;
+    left: 75px;
+    bottom: 17px;
+    width: 40px;
+    transform: rotate(120deg);
+    background: #6878d6;
+    height: 3px;
+    border-radius: 30px;
+}
+
+.kor {
+    position: absolute;
+    width: 86px;
+    background: #6878d6;
+    height: 3px;
+    border-radius: 30px;
+}
+.fotter {
+    
+    position: absolute;
+    top: 306px;
+    left: 10px;
+}
+.bale {
+    width: 20px;
+    height: 20px;
+}
+.fottertext {
+    position: absolute;
+    top: 0;
+    left: 100px;
+    font-family: Shabnam;
+}
+.fottertext1 {
+    position: absolute;
+    top: 0;
+    left: 290px;
+    font-family: Shabnam;
+}
+.fottertext2 {
+    position: absolute;
+    top: 0;
+    width: 90px;
+    left: 450px;
+    font-family: Shabnam;
+}
+
+
+.link {
+    position: relative;
+    top: 10px;
+    left: 10px;
+    width: 90px;
+    height: 30px;
+    background: #aa5eff;
+    border-radius: 30px;
+}
+
+.textlink {
+    position: absolute;
+    top: 8px;
+    left: 11px;
+    font-size: 15px;
+    color: #104000;
+    font-family: Shabnam;
+}
